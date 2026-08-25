@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Jichi</title>
+<meta name="description" content="Desafío 1: Del relato a una experiencia audiovisual y digital — basado en la leyenda boliviana de El Jichi.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Gradiente reutilizable para los divisores de río -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="riverGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff847c" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#ff847c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#feceab" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="container">
+    <a href="#inicio" class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 20c4-8 8-8 12 0s8 8 12 0 8-8 8-8" stroke="#ff847c" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="8" cy="17" r="2" fill="#feceab"/>
+      </svg>
+      <span class="brand-text">
+        <strong>El Jichi</strong>
+        <!-- <span>Gestión Hídrica Sostenible</span> -->
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#relato">Relato</a>
+      <a href="#video">Video</a>
+      <a href="#guion">Guion</a>
+      <a href="#heroe">Camino del héroe</a>
+      <a href="#sistemas">Producto</a>
+      <a href="#ia">IA</a>
+      <a href="#presentacion">Presentación</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <path d="M-50 620 C 150 560, 300 700, 500 600 S 850 480, 1250 580" stroke="#ff847c" stroke-width="1.4" fill="none" opacity="0.35"/>
+      <path d="M-50 680 C 200 640, 380 760, 600 660 S 950 560, 1250 650" stroke="#feceab" stroke-width="1" fill="none" opacity="0.22"/>
+      <path d="M-50 560 C 180 500, 340 620, 560 540 S 900 420, 1250 520" stroke="#ff847c" stroke-width="0.8" fill="none" opacity="0.18"/>
+    </svg>
+  </div>
+
+  <div class="container">
+    <div class="hero-content reveal">
+      <div class="hero-meta">
+      </div>
+
+      <h1>El Jichi: guardián del agua, <em>guía de una gestión hídrica sostenible</em></h1>
+
+      <p class="lead">
+        Un proyecto que traduce la leyenda ancestral boliviana de El Jichi —el espíritu
+        serpiente que habita y protege las aguas— en una experiencia audiovisual y un
+        producto de Ingeniería de Sistemas orientado al monitoreo y cuidado de los
+        recursos hídricos.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#video" class="btn btn--primary">Ver el video del proyecto</a>
+        <a href="#sistemas" class="btn btn--ghost">Explorar el producto técnico</a>
+      </div>
+
+      <div class="hero-student">
+        <div class="avatar">AYR</div>
+        <div>
+          <strong>Aruquipa Yujra Rodrigo</strong>
+          <small>Ingeniería de Sistemas — Universidad Mayor de San Andrés (UMSA)</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <span>DESLIZA</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 36 C 150 6, 300 66, 450 36 S 750 6, 900 36 S 1050 66, 1200 36" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 1: RELATO ================= -->
+<section class="section" id="relato">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 01</span>
+      <h2>Del relato ancestral a la problemática actual</h2>
+      <p>El mito de El Jichi como punto de partida narrativo, y su vínculo directo con los
+      desafíos contemporáneos de gestión de recursos hídricos en Bolivia.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="story-block reveal">
+        <h3><span class="turq-text">01</span> Origen y contexto ancestral</h3>
+        <p>
+          Cuenta la leyenda que, en las profundidades de los ríos y lagos del Estado Plurinacional de Bolivia, según la tradición de los pueblos originarios, habita una criatura mítica conocida como el Jichi.
+Este ser se presenta en forma de una serpiente gigante, de escamas resplandecientes que reflejan los colores del agua que protege.
+Su presencia es venerada por las comunidades locales como una guardiana de los recursos hídricos y una fuerza protectora de la naturaleza.
+La historia cuenta que hace muchos años, cuando los pobladores de la región comenzaron a abusar de los ríos y lagos, extrayendo agua en exceso y contaminándola con sus acciones imprudentes, el Jichi empezó a manifestar su descontento.
+Empezaba señales a través de movimientos sísmicos en la tierra y cambios bruscos en el clima, advirtiéndole a la gente sobre las consecuencias de su comportamiento.
+Sin embargo, los humanos no escucharon las advertencias del Jichi y continuaron explotando los recursos hídricos sin consideración por la naturaleza.
+Entonces, este decidió tomar medidas mas drásticas para proteger las aguas que tanto amaba.
+Se dice que emergió de las profundidades de los ríos en forma de una serpiente gigante y comenzó a recorrer los afluentes, recordándole a la gente la importancia de tratar con respeto y gratitud el regalo del agua.  
+Las comunidades que honraban al Jichi y cuidaban las fuentes de agua eran bendecidas con abundancia y prosperidad, mientras que, aquellas que desafiaban su autoridad sufrían las consecuencias de su ira.
+Esta historia se convirtió en una lección para las generaciones venideras, enseñando la importancia de vivir en armonía con la naturaleza, protegiendo los recursos naturales para el bienestar de todos los seres vivos.
+        </p>
+        
+      </div>
+
+      <div class="story-block story-block--gold reveal">
+        <h3><span class="gold-text">02</span> Conexión con la gestión hídrica actual</h3>
+        <p>
+          Hoy, la advertencia simbólica del Jichi encuentra un paralelo directo
+          en problemas reales: fugas no detectadas, consumo excesivo, contaminación de
+          fuentes y falta de monitoreo en sistemas de distribución de agua en comunidades
+          urbanas y rurales de Bolivia.
+        </p>
+        <p>
+          El proyecto propone que la tecnología cumpla, en el presente, un rol equivalente
+          al del guardián mítico: vigilar, alertar y proteger el recurso hídrico antes de
+          que el daño sea irreversible.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 40 C 160 70, 320 10, 480 40 S 780 70, 940 40 S 1100 10, 1200 40" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 2: VIDEO ================= -->
+<section class="section section--alt" id="video">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 02</span>
+      <h2>Video del proyecto</h2>
+      <p>Pieza audiovisual que adapta el relato de El Jichi a la
+      problemática de la gestión hídrica.</p>
+    </div>
+
+    <div class="video-frame reveal">
+      <!-- Reemplazar "VIDEO_ID" por el ID real del video de YouTube/Vimeo -->
+      <iframe
+        src="https://www.youtube.com/embed/d_LeCAOPNkg"
+        title="El Jichi — Video del proyecto"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+
+      <!-- Alternativa con video HTML5 propio (comentar el iframe y descomentar esto):
+      <video controls poster="assets/img/video-poster.jpg">
+        <source src="assets/video/el-jichi.mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de video.
+      </video>
+      -->
+    </div>
+
+    <div class="video-caption">
+      <span>Duración: 01:40 min</span>
+      <span>Herramientas: [ClipChamp]</span>
+    </div>
+  </div>
+</section>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 36 C 150 6, 300 66, 450 36 S 750 6, 900 36 S 1050 66, 1200 36" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 3: GUION Y STORYBOARD ================= -->
+<section class="section" id="guion">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 03</span>
+      <h2>Guion técnico y storyboard</h2>
+      <p>Síntesis narrativa de "El Jichi: El Despertar del Río".</p>
+    </div>
+
+    <div class="hero-meta reveal" style="margin-bottom:22px;">
+      <span class="pill">Género: Plataformero 2D con exploración y acertijos</span>
+      <span class="pill">Estilo: Pixel art </span>
+    </div>
+
+    <div class="table-wrap reveal">
+      <table class="script-table">
+        <thead>
+          <tr>
+            <th>Momento</th>
+            <th>Síntesis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cell-scene">Premisa</td>
+            <td>Una comunidad vivía en armonía con un río protegido por el Jichi, hasta que el uso excesivo del agua rompió ese equilibrio.</td>
+          </tr>
+          <tr>
+            <td class="cell-scene">Protagonista</td>
+            <td>Un joven de la comunidad descubre el río casi seco y explora el entorno para entender qué ocurre.</td>
+          </tr>
+          <tr>
+            <td class="cell-scene">Problema</td>
+            <td>Desvíos y bloqueos alteraron el flujo natural del agua: zonas secas, vegetación deteriorada, fuentes inactivas.</td>
+          </tr>
+          <tr>
+            <td class="cell-scene">Aparición del Jichi</td>
+            <td>El guardián se manifiesta y muestra el río en su estado original: <em>"El agua conoce su camino. Ustedes fueron quienes lo olvidaron."</em></td>
+          </tr>
+          <tr>
+            <td class="cell-scene">Desarrollo</td>
+            <td>El jugador restaura fuentes y canales resolviendo acertijos ambientales; cada avance revive una zona del ecosistema.</td>
+          </tr>
+          <tr>
+            <td class="cell-scene">Clímax y resolución</td>
+            <td>Al liberar la fuente principal, el río vuelve a fluir. El Jichi aclara que no debía ser vencido, sino recordado: el agua no pertenece a nadie.</td>
+          </tr>
+          <tr>
+            <td class="cell-scene">Mensaje final</td>
+            <td>"El Jichi no es el enemigo, es el guardián del agua. Cuando protegemos el agua, protegemos la vida."</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subsection-title reveal">Storyboard</h3>
+    <p class="reveal" style="color:var(--text-secondary); margin-top:-14px; margin-bottom:24px; max-width:60ch;">
+      
+    </p>
+
+    <div class="storyboard-grid reveal" id="storyboardGrid">
+      <!-- Las 8 tarjetas se generan a continuación; cada una es un botón con imagen + fallback -->
+    </div>
+  </div>
+</section>
+
+<!-- Modal de storyboard -->
+<div class="sb-modal" id="sbModal">
+  <div class="sb-modal-inner">
+    <button class="sb-modal-close" id="sbModalClose" aria-label="Cerrar">✕</button>
+    <div class="sb-modal-frame" id="sbModalFrame"></div>
+    <div class="sb-modal-title" id="sbModalTitle"></div>
+    <div class="sb-modal-desc" id="sbModalDesc"></div>
+  </div>
+</div>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 40 C 160 70, 320 10, 480 40 S 780 70, 940 40 S 1100 10, 1200 40" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 4: CAMINO DEL HÉROE ================= -->
+<section class="section section--alt" id="heroe">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 04</span>
+      <h2>El camino del héroe</h2>
+    </div>
+
+    <div class="hero-journey">
+      <div class="journey-step reveal" data-step="1">
+        <span class="journey-tag">Mundo ordinario</span>
+        <h4>La comunidad y el río en calma</h4>
+        <p>El protagonista vive en una comunidad que depende del río para su vida cotidiana.</p>
+      </div>
+      <div class="journey-step reveal" data-step="2">
+        <span class="journey-tag">Llamado a la aventura</span>
+        <h4>Los primeros signos de escasez</h4>
+        <p>Descubre que el río está perdiendo su flujo y decide investigar qué está ocurriendo.</p>
+      </div>
+      <div class="journey-step reveal" data-step="3">
+        <span class="journey-tag">Rechazo o duda</span>
+        <h4>La comunidad minimiza el problema</h4>
+        <p>Al principio piensa que simplemente se trata de una sequía o un problema temporal y duda de las historias sobre el Jichi.</p>
+      </div>
+      <div class="journey-step reveal" data-step="4">
+        <span class="journey-tag">Mentor o guía</span>
+        <h4>Aparece la leyenda de El Jichi</h4>
+        <p>El Jichi cumple esta función. No acompaña directamente al protagonista, pero aparece para mostrarle el camino y las consecuencias de sus acciones.</p>
+      </div>
+      <div class="journey-step reveal" data-step="5">
+        <span class="journey-tag">Cruce del umbral</span>
+        <h4>Decisión de actuar</h4>
+        <p>El protagonista abandona la seguridad de la comunidad y comienza a explorar las zonas afectadas del río.</p>
+      </div>
+      <div class="journey-step reveal" data-step="6">
+        <span class="journey-tag">Pruebas y obstáculos</span>
+        <h4>Diagnóstico del sistema tradicional</h4>
+        <p>Debe superar plataformas, activar fuentes, resolver acertijos y restaurar diferentes partes del flujo del agua.</p>
+      </div>
+      <div class="journey-step reveal" data-step="7">
+        <span class="journey-tag">Acercamiento al conflicto</span>
+        <h4>Diseño de la solución tecnológica</h4>
+        <p>Descubre que el problema no es solamente natural, sino que las acciones humanas alteraron el equilibrio del agua.</p>
+      </div>
+      <div class="journey-step reveal" data-step="8">
+        <span class="journey-tag">Prueba suprema</span>
+        <h4>Implementación y primeros obstáculos</h4>
+        <p>Debe activar la fuente principal y restaurar completamente el flujo del río.</p>
+      </div>
+      <div class="journey-step reveal" data-step="9">
+        <span class="journey-tag">Recompensa</span>
+        <h4>El agua vuelve a fluir con equilibrio</h4>
+        <p>El agua vuelve a circular, la naturaleza se recupera y la comunidad vuelve a tener un ecosistema equilibrado.</p>
+      </div>
+      <div class="journey-step reveal" data-step="10">
+        <span class="journey-tag">Regreso y transformación</span>
+        <h4>Nueva cultura de cuidado hídrico</h4>
+        <p>El protagonista regresa a la comunidad con una nueva comprensión: el agua debe ser utilizada responsablemente y protegida entre todos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 36 C 150 6, 300 66, 450 36 S 750 6, 900 36 S 1050 66, 1200 36" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 5: PRODUCTO — INGENIERÍA DE SISTEMAS ================= -->
+<section class="section" id="sistemas">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 05</span>
+      <h2>Producto específico — Ingeniería de Sistemas</h2>
+      <p>Del relato al sistema: actores, flujo de datos y propuesta tecnológica para
+      la gestión hídrica sostenible.</p>
+    </div>
+
+    <h3 class="subsection-title" style="margin-top:0;">Actores y función</h3>
+    <div class="grid-3 reveal">
+      <div class="card actor-card">
+        <div class="actor-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.6"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h4>Protagonista</h4>
+          <p>Personaje principal que resuelve el problema del agua.</p>
+        </div>
+      </div>
+      <div class="card actor-card">
+        <div class="actor-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h4>Jichi</h4>
+          <p>Guardián del agua y guía espiritual del protagonista.</p>
+        </div>
+      </div>
+      <div class="card actor-card">
+        <div class="actor-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h4>Habitantes de la comunidad</h4>
+          <p>Representan a las personas que dependen del río.</p>
+        </div>
+      </div>
+      <div class="card actor-card">
+        <div class="actor-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-6 4 12 2-6h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h4>Anciano/a de la comunidad</h4>
+          <p>Transmite la historia y conocimiento sobre el Jichi.</p>
+        </div>
+      </div>
+      <div class="card actor-card">
+        <div class="actor-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h4>Naturaleza</h4>
+          <p>Representa el estado del ecosistema.</p>
+        </div>
+      </div>
+      <div class="card actor-card">
+        <div class="actor-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 20V10M12 20V4M19 20v-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h4>Alteración del flujo del agua</h4>
+          <p>Representa la causa del conflicto</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subsection-title">Flujo del sistema</h3>
+    <div class="flow-diagram reveal">
+      <div class="flow-node">
+        <span class="flow-label">Entrada</span>
+        <h5>Captura de datos</h5>
+        <ul>
+          <li>Jugador</li>
+          <li>Controles</li>
+          <li>Información</li>
+          <li>Recursos</li>
+        </ul>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="flow-node">
+        <span class="flow-label">Proceso</span>
+        <h5>Análisis y detección</h5>
+        <ul>
+          <li>Exploración</li>
+          <li>Plataformas, acertijos , interacción</li>
+          <li>Activación de fuentes</li>
+          <li>Restauración del flujo</li>
+        </ul>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="flow-node">
+        <span class="flow-label">Salida</span>
+        <h5>Acción y visualización</h5>
+        <ul>
+          <li>Río recuperado</li>
+          <li>Ecosistema equilibrado</li>
+          <li>Comunidad protegida</li>
+          <li>Aprendizaje ambiental</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="problem-solution reveal">
+      <div class="ps-card ps-card--problem">
+        <h4>⚠ Problema en el sistema tradicional</h4>
+        <p>Contaminación
+
+El deterioro de las fuentes de agua.
+
+Explotación excesiva
+
+Uso del agua sin considerar su disponibilidad.
+
+Falta de conciencia
+
+Desconocimiento de las consecuencias.
+
+Consecuencias
+
+Afectación de comunidades y ecosistemas.</p>
+      </div>
+      <div class="ps-card ps-card--solution">
+        <h4>✓ Propuesta de mejora tecnológica</h4>
+        <p>Desarrollar un videojuego educativo de plataformas 2D en Pixel Art donde el jugador experimente las consecuencias de alterar el equilibrio del agua y aprenda mediante la interacción a proteger los recursos hídricos..</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 40 C 160 70, 320 10, 480 40 S 780 70, 940 40 S 1100 10, 1200 40" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 6: IA Y PROMPT ENGINEERING ================= -->
+<section class="section section--alt" id="ia">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 06</span>
+      <h2>IA y prompt</h2>
+      <p>Registro del proceso iterativo de trabajo con herramientas de inteligencia
+      artificial: del prompt inicial a la versión corregida y su resultado final.</p>
+    </div>
+
+    <div class="prompt-card reveal">
+      <div class="prompt-card-head">
+        <strong>Generación de guion narrativo</strong>
+        <span class="tool-tag">Herramienta: [ChatGPT]</span>
+      </div>
+      <div class="prompt-col">
+        <div class="pc-label">Prompt inicial</div>
+        <p>"Escribe un guion sobre la leyenda de El Jichi."</p>
+      </div>
+      <div class="prompt-col">
+        <div class="pc-label">Resultado inicial</div>
+        <p>Texto genérico, sin conexión clara con la problemática de gestión
+        hídrica ni con la estructura de escenas requerida para el video.</p>
+      </div>
+      <div class="prompt-col is-error">
+        <div class="pc-label">Error / limitación detectada</div>
+        <p>Faltaba especificidad técnica: no incluía tiempos, planos ni el vínculo con la
+        propuesta de Ingeniería de Sistemas.</p>
+      </div>
+      <div class="prompt-col is-fix">
+        <div class="pc-label">Prompt corregido</div>
+        <p>"Elabora un guion breve para el videojuego.
+
+Debe incluir:
+
+Introducción.
+Presentación del protagonista.
+Situación inicial.
+Problema.
+Aparición o intervención del Jichi.
+Desarrollo del conflicto.
+Objetivo del jugador.
+Clímax.
+Resolución.
+Mensaje final.
+
+El guion debe estar pensado para un videojuego, por lo que debe indicar qué hace el jugador y no solamente narrar una historia."</p>
+      </div>
+      <div class="prompt-col is-final" style="grid-column: 1 / -1; border-top: 1px solid var(--border-subtle);">
+        <div class="pc-label">Resultado final</div>
+        <p>Guion estructurado, usado como base directa para la
+        Sección 03 de esta página, con narrativa coherente entre mito y solución técnica.</p>
+      </div>
+    </div>
+
+    <div class="prompt-card reveal">
+      <div class="prompt-card-head">
+        <strong>Diseño del storyboard</strong>
+        <span class="tool-tag">Herramienta: [Gemini/chatGpt/grock]</span>
+      </div>
+      <div class="prompt-col">
+        <div class="pc-label">Prompt inicial</div>
+        <p>"Boceto de una serpiente mítica en un río boliviano."</p>
+      </div>
+      <div class="prompt-col">
+        <div class="pc-label">Resultado inicial</div>
+        <p>Imagen visualmente atractiva pero con estilo fotorrealista, poco
+        adecuado para un storyboard de producción.</p>
+      </div>
+      <div class="prompt-col is-error">
+        <div class="pc-label">Error / limitación detectada</div>
+        <p>El estilo no era consistente con boceto de storyboard (líneas simples, escala de
+        grises, encuadre de cámara marcado).</p>
+      </div>
+      <div class="prompt-col is-fix">
+        <div class="pc-label">Prompt corregido</div>
+        <p>"`Minimalist storyboard sketch, stickman protagonist standing near a small village looking at a dried-up narrow river, dead trees, simple line art, white background, black ink vector style, stick figure aesthetic, clean storyboard frame --ar 16:9`"</p>
+      </div>
+      <div class="prompt-col is-final" style="grid-column: 1 / -1; border-top: 1px solid var(--border-subtle);">
+        <div class="pc-label">Resultado final</div>
+        <p>Set de 7 bocetos coherentes en estilo, usados en la galería de
+        storyboard de la Sección 03.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="river-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 72" preserveAspectRatio="none">
+    <path d="M0 36 C 150 6, 300 66, 450 36 S 750 6, 900 36 S 1050 66, 1200 36" />
+  </svg>
+</div>
+
+<!-- ================= SECCIÓN 7: PRESENTACIÓN ================= 
+<section class="section" id="presentacion">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Sección 07</span>
+      <h2>Presentación integrada</h2>
+      <p>Diapositivas de sustentación del proyecto, embebidas directamente en la página.
+      Reemplaza el enlace por el de tu presentación en Google Slides, Canva o PDF.</p>
+    </div>
+
+    <div class="slides-frame reveal">
+      <!-- Reemplazar por el enlace de "Publicar en la web" de Google Slides, o el embed de Canva 
+      <iframe
+        src="https://docs.google.com/presentation/d/e/PLACEHOLDER_ID/embed?start=false&loop=false&delayms=3000"
+        title="Presentación — El Jichi"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+-->
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 20c4-8 8-8 12 0s8 8 12 0 8-8 8-8" stroke="#ff847c" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="8" cy="17" r="2" fill="#feceab"/>
+          </svg>
+          <span class="brand-text">
+            <strong>El Jichi</strong>
+          </span>
+        </div>
+        <p>Proyecto académico que traduce la leyenda boliviana de El Jichi en una
+        experiencia audiovisual y un producto de Ingeniería de Sistemas para el cuidado
+        del agua.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Créditos</h5>
+        <p>Aruquipa Yujra Rodrigo</p>
+        <p>Ingeniería de Sistemas</p>
+        <p>Universidad Mayor de San Andrés (UMSA)</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Enlaces</h5>
+        <a href="#" target="_blank" rel="noopener">Repositorio del proyecto (GitHub)</a>
+        <a href="#" target="_blank" rel="noopener">Documento oficial / informe</a>
+        <a href="#presentacion">Presentación de diapositivas</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Desafío 1: Del relato a una experiencia audiovisual y digital</span>
+      <span>Materia:  Taller Tecnico Superior · Gestión académica 2026</span>
+      <span id="footerDate"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
